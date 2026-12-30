@@ -1,4 +1,4 @@
-# Power Electronic Interface Design of Variable-Speed Vertical Axis Wind Turbines
+# Design and Compensation of a Buck DC-DC Converter (Type-III)
 
 A MATLAB/Simulink simulation of a variable-speed Wind Energy Conversion System (WECS) based on a Permanent Magnet Synchronous Generator (PMSG).
 
