@@ -1,8 +1,6 @@
 # Design and Compensation of a Buck DC-DC Converter (Type-III)
 
-A MATLAB/Simulink simulation of a variable-speed Wind Energy Conversion System (WECS) based on a Permanent Magnet Synchronous Generator (PMSG).
-
-The system utilizes an AC-DC conversion stage and a DC-DC boost converter governed by a Perturb and Observe (P&O) Maximum Power Point Tracking (MPPT) algorithm to optimize power extraction across varying wind profiles.
+This repository contains the small-signal modelling, K-factor Type-III compensator design, and frequency-domain verification of a 100 kHz, 60 V → 15 V (2 A, 30 W) voltage-mode buck DC-DC converter in MATLAB (with an optional TINA-TI SPICE reference).The plant model includes inductor winding resistance ($r_L = 25\ \text{m}\Omega$) and output capacitor ESR ($r_C = 400\ \text{m}\Omega$), and uses TI LM5146 controller specifications ($V_{\text{ref}} = 0.8\ \text{V}$, feedforward gain $k_{\text{FF}} = 15$, error-amplifier $A_{\text{OL}} = 94\ \text{dB}$, $\text{GBW} = 6.5\ \text{MHz}$).
 
 ---
 
