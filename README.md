@@ -4,15 +4,73 @@ This repository contains the small-signal modelling, K-factor Type-III compensat
 
 ---
 
-## System Architecture
+System Specifications
 
-* **Turbine Aerodynamics:** Models aerodynamic power conversion driven by wind velocity inputs.
-* **PMSG (Generator):** Direct-drive machine converting mechanical shaft torque into variable-frequency, variable-voltage AC power.
-* **Rectifier Stage:** AC-DC conversion stage providing unregulated DC power to the intermediate link.
-* **Boost DC-DC Converter:** Regulates the DC bus voltage and adjusts generator loading dynamically to track the maximum power point.
-* **MPPT Control (P&O):** Continuously perturbs the converter switching duty cycle ($D$) and observes power variation ($\Delta P$) to track the peak of the turbine power-speed characteristic.
+Parameter
 
----
+Symbol
+
+Value
+
+Input Voltage
+
+$V_S$
+
+$60\ \text{V}$
+
+Output Voltage
+
+$V_o$
+
+$15\ \text{V}$
+
+Nominal Output Current
+
+$I_o$
+
+$2\ \text{A}$ ($R = 7.5\ \Omega$)
+
+Switching Frequency
+
+$f_s$
+
+$100\ \text{kHz}$
+
+Steady-State Duty Cycle
+
+$D$
+
+$0.25$
+
+Inductance & DCR
+
+$L, r_L$
+
+$300\ \mu\text{H},\ 25\ \text{m}\Omega$
+
+Output Capacitance & ESR
+
+$C, r_C$
+
+$20\ \mu\text{F},\ 400\ \text{m}\Omega$
+
+Inductor Current Ripple
+
+$\Delta I_L$
+
+$0.375\ \text{A}$ ($18.8\%$ of $I_o$)
+
+Reference Voltage
+
+$V_{\text{ref}}$
+
+$0.8\ \text{V}$ (LM5146)
+
+PWM Ramp Amplitude
+
+$V_{\text{ramp}}$
+
+$V_S / 15 = 4\ \text{V}$
 
 ## Operating Parameters & Specifications
 
